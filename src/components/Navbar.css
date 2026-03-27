@@ -1,0 +1,43 @@
+button{
+    background-color: #1E1B4B;
+}
+
+button:hover {
+    background-color: #4F46E5;
+}
+
+nav {
+    background-color: #1E1B4B;
+}
+
+#dropdown-menu {
+    background-color: #1E1B4B;
+    border: 1px solid #4F46E5;
+}
+
+#worcspace-1:hover, #worcspace-2:hover, #worcspace-3:hover, #worcspace-4:hover {
+    background-color: #4F46E5;
+}
+
+#notification:hover {
+    background: transparent;
+}
+
+#avatar:hover {
+    background: transparent;
+}
+
+#avatar{
+    background-color: #bdbaf7;
+    color: #4F46E5;
+}
+
+#avatar:hover {
+    background-color: #1E1B4B;
+    border: 2px solid #4F46E5;
+}
+
+#search {
+    background-color: #1E1B4B;
+    color: #4F46E5;
+}
